@@ -3,3 +3,10 @@ __pycache__/
 *.pyc
 .env
 nai_token.txt
+
+python/
+dist/
+build/
+*.zip
+*.spec
+README_EXE.txt

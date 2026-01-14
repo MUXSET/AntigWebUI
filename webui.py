@@ -6,7 +6,11 @@ from pathlib import Path
 import argparse
 
 # Add tools directory to path
-current_dir = Path(__file__).parent
+if getattr(sys, 'frozen', False):
+    current_dir = Path(sys.executable).parent
+else:
+    current_dir = Path(__file__).parent
+
 sys.path.insert(0, str(current_dir))
 
 from modular_generator import (

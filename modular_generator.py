@@ -40,7 +40,13 @@ from personality_v4 import PersonalityEngineV4
 # 配置加载
 # ============================================================
 
-CONFIG_DIR = Path(__file__).parent / "config"
+if getattr(sys, 'frozen', False):
+    # Running as compiled executable
+    CONFIG_DIR = Path(sys.executable).parent / "config"
+else:
+    # Running as script
+    CONFIG_DIR = Path(__file__).parent / "config"
+
 
 def load_config() -> Dict[str, Dict]:
     """加载所有配置文件"""
@@ -405,7 +411,10 @@ def generate_tachie(
         (保存的文件路径列表, 使用的Prompt, 使用的UC)
     """
     if output_dir is None:
-        output_dir = Path(__file__).parent / "output_tachie"
+        if getattr(sys, 'frozen', False):
+             output_dir = Path(sys.executable).parent / "output_tachie"
+        else:
+             output_dir = Path(__file__).parent / "output_tachie"
     output_dir.mkdir(parents=True, exist_ok=True)
     
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
@@ -717,7 +726,10 @@ def generate_cg(
         (filepath, used_prompts_dict)
     """
     if output_dir is None:
-        output_dir = Path(__file__).parent / "output_cg"
+        if getattr(sys, 'frozen', False):
+             output_dir = Path(sys.executable).parent / "output_cg"
+        else:
+             output_dir = Path(__file__).parent / "output_cg"
     output_dir.mkdir(parents=True, exist_ok=True)
     
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
