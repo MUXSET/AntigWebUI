@@ -59,10 +59,10 @@ def fn_update_tachie_preview(char_id, outfit_id):
 
 def fn_generate_tachie(token, char_id, outfit_id, selected_emotions, remove_bg, custom_prompt, custom_uc, reuse_base, scale):
     if not token:
-        raise gr.Error("Please enter NAI API Token.")
+        raise gr.Error("请输入 NAI API Token。")
     
     if not char_id or not outfit_id:
-         raise gr.Error("Please select character and outfit.")
+         raise gr.Error("请选择角色和服装。")
 
     char_data = characters[char_id]
     outfit_data = outfits[outfit_id]
@@ -81,7 +81,7 @@ def fn_generate_tachie(token, char_id, outfit_id, selected_emotions, remove_bg, 
     base_img_path = None
     if reuse_base and state.last_base_image and os.path.exists(state.last_base_image):
         base_img_path = state.last_base_image
-        print(f"Reusing base image: {base_img_path}")
+        print(f"重用底图: {base_img_path}")
     else:
         # If not reusing, clear the state
         state.last_base_image = None
@@ -111,11 +111,11 @@ def fn_generate_tachie(token, char_id, outfit_id, selected_emotions, remove_bg, 
 
         return output_files, used_prompt, used_uc
     except Exception as e:
-        raise gr.Error(f"Generation failed: {str(e)}")
+        raise gr.Error(f"生成失败: {str(e)}")
 
 def fn_clear_base_image():
     state.last_base_image = None
-    return "Base image cache cleared."
+    return "底图缓存已清除。"
 
 def fn_update_cg_preview(char_id, outfit_id, scene_id):
     if not char_id or not outfit_id or not scene_id:
@@ -129,10 +129,10 @@ def fn_update_cg_preview(char_id, outfit_id, scene_id):
 
 def fn_generate_cg(token, char_id, outfit_id, scene_id, base_prompt, girl_prompt, boy_prompt, uc, scale):
     if not token:
-        raise gr.Error("Please enter NAI API Token.")
+        raise gr.Error("请输入 NAI API Token。")
     
     if not char_id or not outfit_id or not scene_id:
-         raise gr.Error("Please select character, outfit and scene.")
+         raise gr.Error("请选择角色、服装和场景。")
         
     char_data = characters[char_id]
     outfit_data = outfits[outfit_id]
@@ -159,11 +159,11 @@ def fn_generate_cg(token, char_id, outfit_id, scene_id, base_prompt, girl_prompt
             used_prompts["uc"]
         )
     except Exception as e:
-        raise gr.Error(f"Generation failed: {str(e)}")
+        raise gr.Error(f"生成失败: {str(e)}")
 
 def fn_random_char(token, scale):
     if not token:
-        raise gr.Error("Please enter NAI API Token.")
+        raise gr.Error("请输入 NAI API Token。")
         
     rng = RandomCharacterGenerator(CONFIG_DIR)
     char_data = rng.generate()
@@ -171,7 +171,7 @@ def fn_random_char(token, scale):
     outfit_id = "school_uniform" if "school_uniform" in outfits else (list(outfits.keys())[0] if outfits else None)
     
     if not outfit_id:
-         raise gr.Error("No outfits defined in config.")
+         raise gr.Error("配置中未定义服装。")
 
     outfit_data = outfits[outfit_id]
     
@@ -192,11 +192,11 @@ def fn_random_char(token, scale):
             used_uc
         )
     except Exception as e:
-        raise gr.Error(f"Generation failed: {str(e)}")
+        raise gr.Error(f"生成失败: {str(e)}")
 
 def fn_regenerate_random(token, char_json, prompt, uc, scale):
     if not token:
-        raise gr.Error("Please enter NAI API Token.")
+        raise gr.Error("请输入 NAI API Token。")
     
     try:
         char_data = json.loads(char_json)
@@ -219,38 +219,39 @@ def fn_regenerate_random(token, char_json, prompt, uc, scale):
         )
         return str(saved_files[0])
     except Exception as e:
-        raise gr.Error(f"Regeneration failed: {str(e)}")
+        raise gr.Error(f"重新生成失败: {str(e)}")
 
 
 # Build UI
-with gr.Blocks(title="NAI Character Generator") as demo:
-    gr.Markdown("# NAI Character Generator WebUI")
+with gr.Blocks(title="NovelAI 角色生成器") as demo:
+    gr.Markdown("# NovelAI 角色生成器 WebUI")
     
     with gr.Row():
-        token_input = gr.Textbox(label="NAI API Token", placeholder="Enter your NovelAI API key here...", type="password")
+        token_input = gr.Textbox(label="NovelAI API Token (密钥)", placeholder="在此输入您的 NovelAI API 密钥...", type="password")
     
     with gr.Tabs():
         # Tab 1: Tachie
-        with gr.Tab("Tachie Generation"):
+        with gr.Tab("立绘生成 (Tachie)"):
             with gr.Row():
                 with gr.Column(scale=1):
-                    t1_char = gr.Dropdown(choices=char_choices, label="Character", value=char_choices[0] if char_choices else None)
-                    t1_outfit = gr.Dropdown(choices=outfit_choices, label="Outfit", value=outfit_choices[0] if outfit_choices else None)
-                    t1_prompt = gr.TextArea(label="Prompt (Editable)", lines=4)
-                    t1_uc = gr.TextArea(label="Negative Prompt (UC)", lines=2)
+                    t1_char = gr.Dropdown(choices=char_choices, label="角色 (Character)", value=char_choices[0] if char_choices else None)
+                    t1_outfit = gr.Dropdown(choices=outfit_choices, label="服装 (Outfit)", value=outfit_choices[0] if outfit_choices else None)
+                    t1_prompt = gr.TextArea(label="提示词 (可编辑)", lines=4)
+                    t1_uc = gr.TextArea(label="负面提示词 (UC)", lines=2)
+
                     
-                    with gr.Accordion("Advanced Options", open=True):
-                        t1_remove_bg = gr.Checkbox(label="Remove Background", value=True)
-                        t1_reuse_base = gr.Checkbox(label="Reuse Base Image (for Expressions)", value=False)
-                        t1_scale = gr.Slider(label="CFG Scale", minimum=1.1, maximum=15.0, value=6.0, step=0.1)
-                        t1_clear_base_btn = gr.Button("Clear Base Image Cache")
+                    with gr.Accordion("高级选项", open=True):
+                        t1_remove_bg = gr.Checkbox(label="移除背景", value=True)
+                        t1_reuse_base = gr.Checkbox(label="重用底图 (用于表情差分)", value=False)
+                        t1_scale = gr.Slider(label="CFG 提示词相关性", minimum=1.1, maximum=15.0, value=6.0, step=0.1)
+                        t1_clear_base_btn = gr.Button("清除底图缓存")
                     
-                    t1_emotions = gr.CheckboxGroup(choices=core_emotions, value=core_emotions, label="Emotions")
-                    t1_btn = gr.Button("Generate Tachie", variant="primary")
-                    t1_status = gr.Textbox(label="Status", interactive=False)
+                    t1_emotions = gr.CheckboxGroup(choices=core_emotions, value=core_emotions, label="表情 (Emotions)")
+                    t1_btn = gr.Button("生成立绘", variant="primary")
+                    t1_status = gr.Textbox(label="状态", interactive=False)
 
                 with gr.Column(scale=2):
-                    t1_gallery = gr.Gallery(label="Output")
+                    t1_gallery = gr.Gallery(label="输出结果")
             
             # Update prompt when char/outfit changes
             t1_char.change(fn_update_tachie_preview, inputs=[t1_char, t1_outfit], outputs=[t1_prompt, t1_uc])
@@ -267,21 +268,21 @@ with gr.Blocks(title="NAI Character Generator") as demo:
             t1_clear_base_btn.click(fn_clear_base_image, inputs=[], outputs=t1_status)
             
         # Tab 2: CG
-        with gr.Tab("CG Generation"):
+        with gr.Tab("CG 生成"):
             with gr.Row():
                 with gr.Column():
-                    t2_char = gr.Dropdown(choices=char_choices, label="Character", value=char_choices[0] if char_choices else None)
-                    t2_outfit = gr.Dropdown(choices=outfit_choices, label="Outfit", value=outfit_choices[0] if outfit_choices else None)
-                    t2_scene = gr.Dropdown(choices=scene_choices, label="Scene", value=scene_choices[0] if scene_choices else None)
-                    t2_base_prompt = gr.TextArea(label="Base Prompt", lines=3)
-                    t2_girl_prompt = gr.TextArea(label="Girl Prompt", lines=3)
-                    t2_boy_prompt = gr.TextArea(label="Boy Prompt", lines=3)
-                    t2_uc = gr.TextArea(label="Negative Prompt (UC)", lines=3)
-                    t2_scale = gr.Slider(label="CFG Scale", minimum=1.1, maximum=15.0, value=6.0, step=0.1)
+                    t2_char = gr.Dropdown(choices=char_choices, label="角色 (Character)", value=char_choices[0] if char_choices else None)
+                    t2_outfit = gr.Dropdown(choices=outfit_choices, label="服装 (Outfit)", value=outfit_choices[0] if outfit_choices else None)
+                    t2_scene = gr.Dropdown(choices=scene_choices, label="场景 (Scene)", value=scene_choices[0] if scene_choices else None)
+                    t2_base_prompt = gr.TextArea(label="基础提示词 (Base)", lines=3)
+                    t2_girl_prompt = gr.TextArea(label="女性角色提示词 (Girl)", lines=3)
+                    t2_boy_prompt = gr.TextArea(label="男性角色提示词 (Boy)", lines=3)
+                    t2_uc = gr.TextArea(label="负面提示词 (UC)", lines=3)
+                    t2_scale = gr.Slider(label="CFG 提示词相关性", minimum=1.1, maximum=15.0, value=6.0, step=0.1)
                     
-                    t2_btn = gr.Button("Generate CG", variant="primary")
+                    t2_btn = gr.Button("生成 CG", variant="primary")
                 with gr.Column():
-                    t2_image = gr.Image(label="Output")
+                    t2_image = gr.Image(label="输出结果")
             
             # Update prompts when char/outfit/scene changes
             for elem in [t2_char, t2_outfit, t2_scene]:
@@ -298,17 +299,17 @@ with gr.Blocks(title="NAI Character Generator") as demo:
             )
             
         # Tab 3: Random
-        with gr.Tab("Random Character"):
+        with gr.Tab("随机角色"):
             with gr.Row():
                 with gr.Column():
-                    t3_btn = gr.Button("Generate New Random", variant="primary")
-                    t3_prompt = gr.TextArea(label="Prompt (Editable)", lines=4)
-                    t3_uc = gr.TextArea(label="Negative Prompt (UC)", lines=2)
-                    t3_scale = gr.Slider(label="CFG Scale", minimum=1.1, maximum=15.0, value=6.0, step=0.1)
-                    t3_regen_btn = gr.Button("Regenerate (Redraw)")
-                    t3_json = gr.JSON(label="Character Data")
+                    t3_btn = gr.Button("生成新随机角色", variant="primary")
+                    t3_prompt = gr.TextArea(label="提示词 (可编辑)", lines=4)
+                    t3_uc = gr.TextArea(label="负面提示词 (UC)", lines=2)
+                    t3_scale = gr.Slider(label="CFG 提示词相关性", minimum=1.1, maximum=15.0, value=6.0, step=0.1)
+                    t3_regen_btn = gr.Button("重新生成 (重绘)")
+                    t3_json = gr.JSON(label="角色数据")
                 with gr.Column():
-                    t3_image = gr.Image(label="Preview (Base Tachie)")
+                    t3_image = gr.Image(label="预览 (基础立绘)")
             
             t3_btn.click(
                 fn_random_char,
@@ -323,7 +324,7 @@ with gr.Blocks(title="NAI Character Generator") as demo:
             )
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="NAI Character Generator WebUI")
+    parser = argparse.ArgumentParser(description="NovelAI 角色生成器 WebUI")
     parser.add_argument("--port", type=int, default=17861, help="Server port (Default: 17861)")
     parser.add_argument("--share", action="store_true", help="Create a public link")
     args = parser.parse_args()
