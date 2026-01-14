@@ -1,0 +1,266 @@
+{
+    "_comment": "性格系统 v4.3 - 与 expressions.json v4.3 同步",
+    "personalities": {
+        "genki": {
+            "name": "元气 (Genki)",
+            "description": "活泼开朗，永远充满活力",
+            "corruption_path": "堕落后变色情狂，享受型",
+            "slots": {
+                "default": "happy_bright",
+                "happy": "happy_laugh",
+                "angry": "angry_frown",
+                "sad": "sad_crying",
+                "shy": "shy_blush",
+                "surprise": "surprised_shock",
+                "fear": "scared_fear",
+                "disgust": "angry_frown",
+                "love": "love_gentle",
+                "aroused": "aroused_light",
+                "climax": "ahegao_smile",
+                "broken": "broken_crying"
+            },
+            "corruption_variants": {
+                "resist": "resist_tears",
+                "reluctant": "reluctant_pleasure",
+                "submit": "submit_accepting",
+                "addicted": "addicted_ecstasy"
+            }
+        },
+        "bookworm": {
+            "name": "文学少女 (Bookworm)",
+            "description": "喜欢读书，知性气息，眼镜娘",
+            "stat_modifier": {
+                "mental": 10
+            },
+            "override": {
+                "default": "neutral_reading",
+                "shy": "shy_hiding"
+            }
+        },
+        "pure": {
+            "name": "清楚 (Pure)",
+            "description": "温柔贤惠，大和抚子",
+            "corruption_path": "抵抗到底或完全屈服",
+            "slots": {
+                "default": "neutral_calm",
+                "happy": "happy_gentle",
+                "angry": "sad_light",
+                "sad": "sad_tearing",
+                "shy": "shy_heavy",
+                "surprise": "surprised_mild",
+                "fear": "scared_fear",
+                "disgust": "sad_light",
+                "love": "love_gentle",
+                "aroused": "aroused_shy",
+                "climax": "ahegao_crying",
+                "broken": "broken_empty"
+            },
+            "corruption_variants": {
+                "resist": "resist_pleading",
+                "reluctant": "reluctant_confused",
+                "submit": "submit_obedient",
+                "addicted": "addicted_craving"
+            }
+        },
+        "gal": {
+            "name": "辣妹 (Gal)",
+            "description": "奔放随性，时尚自信",
+            "corruption_path": "迅速适应，享受型",
+            "slots": {
+                "default": "happy_bright",
+                "happy": "happy_laugh",
+                "angry": "angry_frown",
+                "sad": "sad_light",
+                "shy": "shy_blush",
+                "surprise": "surprised_shock",
+                "fear": "scared_fear",
+                "disgust": "angry_frown",
+                "love": "love_gentle",
+                "aroused": "aroused_heavy",
+                "climax": "ahegao_smile",
+                "broken": "broken_crying"
+            },
+            "corruption_variants": {
+                "resist": "resist_glare",
+                "reluctant": "reluctant_endure",
+                "submit": "submit_accepting",
+                "addicted": "addicted_ecstasy"
+            }
+        },
+        "kuudere": {
+            "name": "无口 (Kuudere)",
+            "description": "沉默寡言，表情稀少",
+            "corruption_path": "表面无变化内心崩溃",
+            "slots": {
+                "default": "neutral_cold",
+                "happy": "happy_gentle",
+                "angry": "neutral_cold",
+                "sad": "sad_light",
+                "shy": "shy_blush",
+                "surprise": "surprised_mild",
+                "fear": "neutral_cold",
+                "disgust": "neutral_cold",
+                "love": "happy_gentle",
+                "aroused": "aroused_light",
+                "climax": "ahegao_basic",
+                "broken": "broken_empty"
+            },
+            "corruption_variants": {
+                "resist": "resist_glare",
+                "reluctant": "reluctant_endure",
+                "submit": "submit_obedient",
+                "addicted": "addicted_craving"
+            }
+        },
+        "tsundere": {
+            "name": "傲娇 (Tsundere)",
+            "description": "强势但害羞，口嫌体正直",
+            "corruption_path": "口嫌体正直，反差萌",
+            "slots": {
+                "default": "angry_frown",
+                "happy": "happy_closed",
+                "angry": "angry_rage",
+                "sad": "sad_tearing",
+                "shy": "shy_tsundere",
+                "surprise": "surprised_shock",
+                "fear": "scared_fear",
+                "disgust": "angry_frown",
+                "love": "shy_heavy",
+                "aroused": "shy_tsundere",
+                "climax": "ahegao_crying",
+                "broken": "broken_crying"
+            },
+            "corruption_variants": {
+                "resist": "resist_glare",
+                "reluctant": "reluctant_confused",
+                "submit": "submit_waiting",
+                "addicted": "addicted_craving"
+            }
+        },
+        "yandere": {
+            "name": "病娇 (Yandere)",
+            "description": "偏执痴迷，极端情绪",
+            "corruption_path": "黑化或更加执着",
+            "slots": {
+                "default": "yandere_stare",
+                "happy": "yandere_love",
+                "angry": "yandere_shadow",
+                "sad": "sad_crying",
+                "shy": "love_obsessed",
+                "surprise": "surprised_shock",
+                "fear": "yandere_shadow",
+                "disgust": "yandere_stare",
+                "love": "love_obsessed",
+                "aroused": "yandere_love",
+                "climax": "ahegao_basic",
+                "broken": "yandere_crazy"
+            },
+            "corruption_variants": {
+                "resist": "yandere_shadow",
+                "reluctant": "yandere_love",
+                "submit": "love_obsessed",
+                "addicted": "addicted_craving"
+            }
+        },
+        "mesugaki": {
+            "name": "雌小鬼 (Mesugaki)",
+            "description": "嘲讽调皮，看不起人",
+            "corruption_path": "被玩坏哭泣求饶",
+            "slots": {
+                "default": "mesugaki_smirk",
+                "happy": "mesugaki_mock",
+                "angry": "disgust_sneer",
+                "sad": "angry_frown",
+                "shy": "shy_tsundere",
+                "surprise": "surprised_shock",
+                "fear": "scared_fear",
+                "disgust": "disgust_contempt",
+                "love": "love_shy",
+                "aroused": "aroused_heavy",
+                "climax": "mesugaki_broken",
+                "broken": "mesugaki_broken"
+            },
+            "corruption_variants": {
+                "resist": "mesugaki_smirk",
+                "reluctant": "reluctant_confused",
+                "submit": "mesugaki_defeated",
+                "addicted": "mesugaki_broken"
+            }
+        },
+        "ojou": {
+            "name": "大小姐 (Ojou-sama)",
+            "description": "高傲优雅，贵族气质",
+            "corruption_path": "堕落成母猪，反差极大",
+            "slots": {
+                "default": "ojou_haughty",
+                "happy": "smug_confident",
+                "angry": "ojou_disgust",
+                "sad": "sad_tearing",
+                "shy": "shy_heavy",
+                "surprise": "surprised_shock",
+                "fear": "scared_terrified",
+                "disgust": "ojou_disgust",
+                "love": "love_shy",
+                "aroused": "aroused_shy",
+                "climax": "ojou_fallen",
+                "broken": "ojou_begging"
+            },
+            "corruption_variants": {
+                "resist": "resist_glare",
+                "reluctant": "reluctant_confused",
+                "submit": "ojou_fallen",
+                "addicted": "ojou_begging"
+            }
+        },
+        "dandere": {
+            "name": "弱气 (Dandere)",
+            "description": "胆小内向，容易被欺负",
+            "corruption_path": "容易被控制，顺从型",
+            "slots": {
+                "default": "dandere_timid",
+                "happy": "happy_gentle",
+                "angry": "sad_light",
+                "sad": "sad_crying",
+                "shy": "shy_heavy",
+                "surprise": "surprised_shock",
+                "fear": "dandere_scared",
+                "disgust": "sad_light",
+                "love": "love_shy",
+                "aroused": "aroused_shy",
+                "climax": "ahegao_crying",
+                "broken": "broken_empty"
+            },
+            "corruption_variants": {
+                "resist": "resist_pleading",
+                "reluctant": "reluctant_confused",
+                "submit": "submit_obedient",
+                "addicted": "addicted_craving"
+            }
+        },
+        "lazy": {
+            "name": "懒惰 (Darudere)",
+            "description": "永远犯困，懒洋洋，虽然怕麻烦但会配合",
+            "corruption_path": "因懒得反抗而迅速成为肉便器",
+            "slots": {
+                "default": "bored_sleepy",
+                "happy": "happy_gentle",
+                "angry": "annoyed_irritated",
+                "sad": "neutral_sleepy",
+                "shy": "shy_blush",
+                "surprise": "surprised_mild",
+                "fear": "neutral_sleepy",
+                "disgust": "bored_sleepy",
+                "love": "happy_closed",
+                "aroused": "neutral_sleepy",
+                "climax": "ahegao_basic",
+                "broken": "neutral_sleepy"
+            },
+            "corruption_variants": {
+                "resist": "bored_sleepy",
+                "reluctant": "reluctant_endure",
+                "submit": "submit_lying_down",
+                "addicted": "addicted_sleepy"
+            }
+        }
+    }
+}

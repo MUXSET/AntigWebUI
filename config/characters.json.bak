@@ -1,0 +1,75 @@
+{
+    "_comment": "角色配置 - uc_extra 用于角色专用的负面提示词 (防止眼睛/头发颜色变化等)",
+    "sakura": {
+        "name": "樱",
+        "personality": "genki",
+        "traits": [],
+        "uc_extra": "blue eyes, purple eyes, red eyes, black hair, blonde hair, white hair",
+        "base": {
+            "prompt": "1girl, solo, upper body, facing viewer",
+            "hair": "long hair, pink hair, straight hair, blunt bangs",
+            "eyes": "green eyes",
+            "skin": "pale skin",
+            "body": "medium breasts, slender"
+        }
+    },
+    "mei": {
+        "name": "芽衣",
+        "personality": "kuudere",
+        "traits": [],
+        "uc_extra": "blue eyes, green eyes, red eyes, blonde hair, pink hair, white hair",
+        "base": {
+            "prompt": "1girl, solo, upper body, facing viewer",
+            "hair": "short hair, black hair, bob cut, hair over one eye",
+            "eyes": "purple eyes",
+            "skin": "pale skin",
+            "body": "large breasts, curvy"
+        }
+    },
+    "luna": {
+        "name": "露娜",
+        "personality": "mesugaki",
+        "traits": [
+            "hentai"
+        ],
+        "uc_extra": "blue eyes, green eyes, purple eyes, black hair, blonde hair, pink hair",
+        "base": {
+            "prompt": "1girl, solo, upper body, facing viewer",
+            "hair": "very long hair, white hair, wavy hair",
+            "eyes": "red eyes",
+            "skin": "pale skin",
+            "body": "small breasts, petite"
+        }
+    },
+    "olga": {
+        "name": "奥尔加",
+        "personality": "gal",
+        "traits": [
+            "sadist"
+        ],
+        "uc_extra": "blue eyes, green eyes, red eyes, black hair, blonde hair, pink hair, pale skin",
+        "base": {
+            "prompt": "1girl, solo, upper body, facing viewer",
+            "hair": "very long hair, white hair, straight hair",
+            "eyes": "purple eyes",
+            "skin": "dark skin",
+            "body": "huge breasts, voluptuous, elf"
+        }
+    },
+    "aira": {
+        "name": "爱拉",
+        "personality": "pure",
+        "traits": [
+            "slutty",
+            "busty"
+        ],
+        "uc_extra": "purple eyes, green eyes, red eyes, black hair, pink hair, white hair",
+        "base": {
+            "prompt": "1girl, solo, upper body, facing viewer",
+            "hair": "long hair, blonde hair, twin tails",
+            "eyes": "blue eyes",
+            "skin": "pale skin",
+            "body": "large breasts, curvy"
+        }
+    }
+}

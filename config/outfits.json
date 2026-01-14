@@ -1,0 +1,82 @@
+{
+    "school_uniform": {
+        "name": "校服",
+        "tags": "school uniform, dark blue blazer, long sleeves, white blouse, red ribbon, pleated skirt, black thighhighs",
+        "uc_extra": "casual clothes, swimsuit, nude, dress"
+    },
+    "casual": {
+        "name": "休闲装",
+        "tags": "casual clothes, white t-shirt, denim shorts, sneakers",
+        "uc_extra": "school uniform, swimsuit, nude, formal"
+    },
+    "swimsuit_white": {
+        "name": "白色泳装",
+        "tags": "white bikini, side-tie bikini bottom, barefoot",
+        "uc_extra": "school uniform, dress, nude"
+    },
+    "swimsuit_school": {
+        "name": "学校泳装",
+        "tags": "school swimsuit, one-piece swimsuit, competition swimsuit, barefoot",
+        "uc_extra": "bikini, school uniform, nude"
+    },
+    "maid": {
+        "name": "女仆装",
+        "tags": "maid, maid dress, maid headdress, white apron, frills, black dress, long sleeves, white thighhighs",
+        "uc_extra": "school uniform, swimsuit, nude, casual"
+    },
+    "nun": {
+        "name": "修女服",
+        "tags": "nun, black nun habit, black veil, white wimple, gold cross necklace, long sleeves, black dress",
+        "uc_extra": "school uniform, swimsuit, nude, white habit"
+    },
+    "bunny": {
+        "name": "兔女郎",
+        "tags": "playboy bunny, bunny girl, leotard, black leotard, rabbit ears, wrist cuffs, pantyhose, high heels",
+        "uc_extra": "school uniform, nude, casual"
+    },
+    "nude": {
+        "name": "全裸",
+        "tags": "nude, completely nude, nipples, pussy, bare shoulders, barefoot",
+        "uc_extra": ""
+    },
+    "underwear": {
+        "name": "内衣",
+        "tags": "underwear only, white bra, white panties, barefoot",
+        "uc_extra": "nude, school uniform, dress"
+    },
+    "gym_clothes": {
+        "name": "体操服",
+        "tags": "gym uniform, bloomers, buruma, white t-shirt, short sleeves, sneakers",
+        "uc_extra": "skirt, school uniform, dress"
+    },
+    "goth_loli": {
+        "name": "哥特萝莉",
+        "tags": "gothic lolita, black dress, frills, lace, headdress, parasol, ribbon",
+        "uc_extra": "casual, swimsuit"
+    },
+    "miko_outfit": {
+        "name": "巫女服",
+        "tags": "miko, japanese clothes, red hakama, white kimono, wide sleeves, tabi",
+        "uc_extra": "shoes, boots, western clothes"
+    },
+    "elegant_dress": {
+        "name": "晚礼服",
+        "tags": "evening dress, elegant, long dress, jewelry, cleavage, bare shoulders",
+        "uc_extra": "casual, school uniform"
+    },
+    "track_suit": {
+        "name": "运动服",
+        "tags": "track suit, jersey, zipper, open jacket, sports bra, shorts",
+        "uc_extra": "dress, skirt"
+    },
+    "office_lady": {
+        "name": "OL装",
+        "tags": "office lady, business suit, pencil skirt, black pantyhose, white shirt, glasses",
+        "uc_extra": "casual, school uniform"
+    },
+    "china_dress": {
+        "name": "旗袍",
+        "tags": "china dress, cheongsam, chinese clothes, side slit, high heels",
+        "uc_extra": "western clothes"
+    }
+}

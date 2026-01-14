@@ -1,0 +1,215 @@
+{
+    "version": "1.0",
+    "official_order": [
+        "hair",
+        "eyes",
+        "skin",
+        "body",
+        "features"
+    ],
+    "categories": {
+        "Hair": {
+            "Main": [
+                "hime cut",
+                "buzz cut",
+                "undercut",
+                "crew cut",
+                "bob cut",
+                "afro, pixie cut",
+                "mohawk",
+                "pompadour",
+                "bowl cut",
+                "beehive hairdo",
+                "huge afro",
+                "mullet"
+            ],
+            "Bangs": [
+                "asymmetrical bangs",
+                "crossed bangs",
+                "parted bangs",
+                "side blunt bangs",
+                "hair slicked back",
+                "swept bangs",
+                "bangs pinned back",
+                "diagonal bangs",
+                "jitome",
+                "side swept bangs",
+                "hair between eyes",
+                "hair over one eye",
+                "hair over eyes",
+                "long bangs",
+                "blunt bangs"
+            ],
+            "Ponytail": [
+                "uneven twintails",
+                "low twintails",
+                "low ponytail",
+                "side ponytail",
+                "split ponytail",
+                "twintails",
+                "folded ponytail",
+                "short twintails",
+                "short ponytail",
+                "braided ponytail",
+                "hair two side up",
+                "hair one side up"
+            ],
+            "Braids": [
+                "tri braids",
+                "low twin braids",
+                "low-braided long hair",
+                "crown braid",
+                "braided bangs",
+                "front braid",
+                "side braid",
+                "single braid",
+                "side braids",
+                "twin braids",
+                "quad braids",
+                "multiple braids",
+                "french braid",
+                "dreadlocks",
+                "long braid"
+            ],
+            "Ahoge": [
+                "ahoge",
+                "antenna hair",
+                "huge ahoge",
+                "heart ahoge"
+            ],
+            "Texture": [
+                "spiked hair",
+                "curly hair",
+                "flipped hair",
+                "wavy hair",
+                "straight hair"
+            ],
+            "Side": [
+                "half updo",
+                "drill hair",
+                "single hair intake",
+                "side drill",
+                "twin drills",
+                "quad drills",
+                "ringlets",
+                "sidelocks",
+                "hair behind ear",
+                "hair intakes"
+            ],
+            "Color": [
+                "blonde hair",
+                "brown hair",
+                "black hair",
+                "blue hair",
+                "purple hair",
+                "pink hair",
+                "red hair",
+                "white hair",
+                "silver hair",
+                "green hair",
+                "orange hair",
+                "grey hair",
+                "multicolored hair",
+                "two-tone hair",
+                "gradient hair"
+            ]
+        },
+        "Body": {
+            "Age": [
+                "toddler",
+                "child",
+                "female child",
+                "teenage",
+                "loli",
+                "oppai loli",
+                "shota",
+                "underage",
+                "petite",
+                "adolescent",
+                "young",
+                "bishoujo",
+                "milf",
+                "mature female",
+                "bara"
+            ],
+            "Breast": [],
+            "Type": [
+                "slim",
+                "curvy",
+                "plump",
+                "skinny",
+                "muscle",
+                "chubby",
+                "petite",
+                "tall",
+                "short"
+            ]
+        },
+        "Eyes": {
+            "Color": [
+                "blue eyes",
+                "red eyes",
+                "green eyes",
+                "purple eyes",
+                "yellow eyes",
+                "brown eyes",
+                "pink eyes",
+                "grey eyes",
+                "black eyes",
+                "aqua eyes",
+                "heterochromia"
+            ],
+            "Shape": [
+                "tsurime",
+                "tareme",
+                "jitome",
+                "sanpaku",
+                "closed eyes"
+            ]
+        },
+        "Skin": {
+            "Color": [
+                "pale skin",
+                "light skin",
+                "fair skin",
+                "tanned skin",
+                "dark skin",
+                "brown skin"
+            ]
+        },
+        "Features": [
+            "makeup",
+            "eyeshadow",
+            "lipstick",
+            "mascara",
+            "long eyelashes",
+            "red lips",
+            "lipgloss",
+            "colored eyelashes",
+            "blush",
+            "light blush",
+            "anime style blush",
+            "nose blush",
+            "nosebleed",
+            "bruise on face",
+            "facial mark",
+            "forehead mark",
+            "anger vein",
+            "mole",
+            "mole under eye",
+            "freckles",
+            "whisker markings",
+            "scar",
+            "scar across eye",
+            "number tattoo",
+            "stomach tattoo",
+            "heart tattoo",
+            "pubic tattoo",
+            "dress tan lines",
+            "tan lines",
+            "food on face",
+            "rice on face",
+            "cream on face"
+        ]
+    }
+}

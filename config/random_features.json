@@ -1,0 +1,151 @@
+{
+  "dna_configuration": {
+    "required_group": {
+      "selection_range": [3, 6],
+      "categories": {
+        "side_hair": [
+          "half updo",
+          "drill hair",
+          "single hair intake",
+          "side drill",
+          "twin drills",
+          "quad drills",
+          "ringlets",
+          "sidelocks",
+          "hair behind ear",
+          "hair intakes"
+        ],
+        "ahoge": [
+          "ahoge",
+          "antenna hair",
+          "huge ahoge",
+          "heart ahoge"
+        ],
+        "bangs": [
+          "asymmetrical bangs",
+          "crossed bangs",
+          "parted bangs",
+          "side blunt bangs",
+          "hair slicked back",
+          "swept bangs",
+          "bangs pinned back",
+          "diagonal bangs",
+          "side swept bangs",
+          "hair between eyes",
+          "hair over one eye",
+          "hair over eyes",
+          "long bangs",
+          "blunt bangs"
+        ],
+        "hair_texture": [
+          "spiked hair",
+          "curly hair",
+          "flipped hair",
+          "wavy hair",
+          "straight hair"
+        ],
+        "hairstyle": [
+          "hime cut",
+          "buzz cut",
+          "undercut",
+          "crew cut",
+          "bob cut",
+          "afro",
+          "pixie cut",
+          "mohawk",
+          "pompadour",
+          "bowl cut",
+          "beehive hairdo",
+          "huge afro",
+          "mullet"
+        ],
+        "braids": [
+          "tri braids",
+          "low twin braids",
+          "low-braided long hair",
+          "crown braid",
+          "braided bangs",
+          "front braid",
+          "side braid",
+          "single braid",
+          "side braids",
+          "twin braids",
+          "quad braids",
+          "multiple braids",
+          "french braid",
+          "dreadlocks",
+          "long braid"
+        ],
+        "ponytail": [
+          "uneven twintails",
+          "low twintails",
+          "low ponytail",
+          "side ponytail",
+          "split ponytail",
+          "twintails",
+          "folded ponytail",
+          "short twintails",
+          "short ponytail",
+          "braided ponytail",
+          "hair two side up",
+          "hair one side up"
+        ],
+        "highlights": [
+          "streaked hair",
+          "[color] streaked hair"
+        ]
+      }
+    },
+    "optional_group": {
+      "selection_range": [3, 6],
+      "categories": {
+        "body_type": [
+          "petite",
+          "loli",
+          "bishoujo",
+          "milf",
+          "mature female",
+          "curvy",
+          "slender",
+          "plump",
+          "flat chest",
+          "small breasts",
+          "medium breasts",
+          "large breasts",
+          "huge breasts",
+          "gigantic breasts"
+        ],
+        "height": [
+          "short stature",
+          "tall",
+          "average height",
+          "very short",
+          "very tall"
+        ],
+        "face_shape": [
+          "round face",
+          "oval face",
+          "sharp face",
+          "long face"
+        ],
+        "accessories": [
+          "glasses",
+          "sunglasses",
+          "mask",
+          "earrings",
+          "necklace",
+          "choker",
+          "hair ribbon",
+          "hair ornament",
+          "hair flower",
+          "hairpin",
+          "hairband",
+          "eyepatch",
+          "bandage",
+          "mole under eye",
+          "beauty mark"
+        ]
+      }
+    }
+  }
+}

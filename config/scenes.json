@@ -1,0 +1,296 @@
+{
+    "_comment": "CG场景定义 - 遵循 NAI V4 多角色生成规范",
+    "_spec_version": "2.0",
+    "_format_notes": {
+        "坐标格式": "|centers:坐标 (5x5网格: A-E列, 1-5行, 如 C3=正中心)",
+        "动作前缀": "source#=发起方, target#=承受方, mutual#=相互",
+        "网格参考": "A1=左上, E1=右上, C3=正中心, A5=左下, E5=右下"
+    },
+    
+    "portrait": {
+        "name": "立绘 (非CG)",
+        "type": "tachie",
+        "scene_composition": "sfw, 1girl, solo",
+        "framing": "upper body, facing viewer",
+        "background": "{{{simple background}}}, {{{white background}}}",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "",
+                "expression_base": "",
+                "uc": ""
+            }
+        },
+        "uc_extra": "detailed background, outdoors, indoors"
+    },
+    
+    "missionary": {
+        "name": "传教士",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, sex, missionary, vaginal, penis",
+        "framing": "from above, upper body, cinematic angle",
+        "background": "on bed, bedroom, dim lighting, indoors, night, intimate atmosphere",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "target#sex, lying, on back, spread legs, arms up, grabbing sheets",
+                "expression_base": "ahegao, blush, open mouth, rolling eyes, tears, drooling, steaming body",
+                "uc": "male, 1boy, standing, sitting, on top"
+            },
+            "boy": {
+                "centers": "C2",
+                "action_tags": "source#sex, male on top, leaning forward, missionary, grabbing hips, between legs",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair, lying"
+            }
+        },
+        "uc_extra": "simple background, white background, fused bodies"
+    },
+    
+    "doggystyle": {
+        "name": "后入",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, sex, doggystyle, sex from behind, vaginal, penis",
+        "framing": "from side, whole body, cinematic angle, depth of field",
+        "background": "on bed, bedroom, indoors",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "target#sex, all fours, arched back, ass up, head down, grabbing sheets",
+                "expression_base": "ahegao, blush, open mouth, looking back, tears, tongue out, steaming body",
+                "uc": "male, 1boy, standing upright, facing viewer"
+            },
+            "boy": {
+                "centers": "B3",
+                "action_tags": "source#sex, kneeling, grabbing hips, hands on hips, behind girl",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair, all fours"
+            }
+        },
+        "uc_extra": "simple background, white background, fused bodies"
+    },
+    
+    "cowgirl": {
+        "name": "骑乘",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, sex, cowgirl position, girl on top, straddling, vaginal, penis",
+        "framing": "from below, pov, upper body, cinematic angle",
+        "background": "",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "source#sex, sitting, straddling, girl on top, leaning forward, hands on chest, bouncing",
+                "expression_base": "ahegao, tongue out, blush, half-closed eyes, drooling, looking down, steaming body",
+                "uc": "male, 1boy, on top, standing"
+            },
+            "boy": {
+                "centers": "C4",
+                "action_tags": "target#sex, lying, on back, pov, hands on waist, grabbing hips",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair, sitting, straddling"
+            }
+        },
+        "uc_extra": "simple background, fused bodies"
+    },
+    
+    "fellatio": {
+        "name": "口交",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, fellatio, oral, penis",
+        "framing": "pov, from above, upper body, face focus, close-up",
+        "background": "",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "source#fellatio, kneeling, kneeling on floor, hands on thighs, licking penis, penis in mouth, looking up",
+                "expression_base": "blush, saliva, looking at viewer, open mouth, tongue out, teary eyes",
+                "uc": "male, 1boy, lying, standing"
+            },
+            "boy": {
+                "centers": "C1",
+                "action_tags": "target#fellatio, standing, pov, hand on head, hand on another's head",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair, kneeling"
+            }
+        },
+        "uc_extra": "simple background, fused bodies"
+    },
+    
+    "paizuri": {
+        "name": "乳交",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, paizuri, breast squeeze, penis between breasts, penis",
+        "framing": "pov, from above, upper body, breast focus",
+        "background": "",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "source#paizuri, kneeling, breast press, breasts, large breasts, pressing breasts together, looking up",
+                "expression_base": "blush, tongue out, looking at viewer, open mouth, happy, smile",
+                "uc": "male, 1boy, flat chest, small breasts"
+            },
+            "boy": {
+                "centers": "C1",
+                "action_tags": "target#paizuri, standing, pov, ejaculation",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair, kneeling"
+            }
+        },
+        "uc_extra": "simple background, fused bodies"
+    },
+    
+    "masturbation": {
+        "name": "自慰",
+        "type": "cg",
+        "scene_composition": "nsfw, 1girl, solo, masturbation, fingering",
+        "framing": "from above, whole body, between legs, pussy focus, cinematic angle",
+        "background": "on bed, bedroom, indoors, dim lighting",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "lying, on back, spread legs, one hand, finger insertion, fingering, fingers in own pussy, other hand, hand on own breast, breast squeeze",
+                "expression_base": "blush, heavy breathing, open mouth, half-closed eyes, tears, drooling, steaming body, sweat",
+                "uc": "male, 1boy, penis"
+            }
+        },
+        "uc_extra": "simple background, 1boy, multiple boys"
+    },
+    
+    "standing_sex": {
+        "name": "站立后入",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, standing sex, sex from behind, vaginal, standing, penis",
+        "framing": "from side, whole body, cinematic angle",
+        "background": "against wall, indoors, dim lighting",
+        "characters": {
+            "girl": {
+                "centers": "D3",
+                "action_tags": "target#sex, standing, bent over, hands on wall, legs apart, ass up, looking back",
+                "expression_base": "ahegao, blush, open mouth, drooling, tears, tongue out, steaming body",
+                "uc": "male, 1boy, lying, sitting, on back"
+            },
+            "boy": {
+                "centers": "B3",
+                "action_tags": "source#sex, standing, behind girl, grabbing hips, hands on hips",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair, bent over"
+            }
+        },
+        "uc_extra": "simple background, white background, on bed, fused bodies"
+    },
+    
+    "mating_press": {
+        "name": "交配压制",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, mating press, sex, vaginal, legs up, deep penetration, penis",
+        "framing": "from above, upper body, cinematic angle",
+        "background": "on bed, bedroom, dim lighting, indoors",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "target#sex, lying, on back, legs up, legs over head, folded, spread legs, arms up, grabbing sheets",
+                "expression_base": "ahegao, fucked silly, blush, tears, drooling, tongue out, rolling eyes, trembling, steaming body",
+                "uc": "male, 1boy, standing, on top"
+            },
+            "boy": {
+                "centers": "C2",
+                "action_tags": "source#sex, male on top, pressing down, leaning forward, grabbing legs, holding legs",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair, folded"
+            }
+        },
+        "uc_extra": "simple background, white background, fused bodies"
+    },
+    
+    "reverse_cowgirl": {
+        "name": "反向骑乘",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, reverse cowgirl, girl on top, sex, vaginal, penis, sitting on penis",
+        "framing": "from behind, whole body, ass focus, cinematic angle",
+        "background": "on bed, bedroom, indoors",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "source#sex, sitting, reverse cowgirl, looking back, ass, bouncing, hands on thighs",
+                "expression_base": "blush, open mouth, looking back at viewer, half-closed eyes, sweat",
+                "uc": "male, 1boy, facing viewer, standing"
+            },
+            "boy": {
+                "centers": "C4",
+                "action_tags": "target#sex, lying, on back, hands on hips, grabbing hips",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair, sitting"
+            }
+        },
+        "uc_extra": "simple background, fused bodies"
+    },
+    
+    "cunnilingus": {
+        "name": "舔阴",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, cunnilingus, oral",
+        "framing": "from above, whole body, between legs, pussy focus",
+        "background": "on bed, bedroom, indoors",
+        "characters": {
+            "girl": {
+                "centers": "C2",
+                "action_tags": "target#cunnilingus, lying, on back, spread legs, hands on head, hand on another's head, thighs",
+                "expression_base": "ahegao, blush, open mouth, rolling eyes, tears, trembling, steaming body",
+                "uc": "male, 1boy, standing, kneeling"
+            },
+            "boy": {
+                "centers": "C4",
+                "action_tags": "source#cunnilingus, lying, between legs, licking pussy, tongue out, face between thighs",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair"
+            }
+        },
+        "uc_extra": "simple background, white background, fused bodies"
+    },
+    
+    "sixty_nine": {
+        "name": "69式",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, 69, oral, mutual oral",
+        "framing": "from side, whole body, cinematic angle",
+        "background": "on bed, bedroom, indoors",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "mutual#oral, source#fellatio, target#cunnilingus, on top, inverted, licking penis, penis in mouth, spread legs",
+                "expression_base": "blush, saliva, open mouth, tongue out, half-closed eyes",
+                "uc": "male, 1boy, on top"
+            },
+            "boy": {
+                "centers": "C3",
+                "action_tags": "mutual#oral, target#fellatio, source#cunnilingus, lying, on back, licking pussy, tongue out, hands on hips",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair, on top"
+            }
+        },
+        "uc_extra": "simple background, white background, fused bodies"
+    },
+    
+    "spooning": {
+        "name": "侧卧式",
+        "type": "cg",
+        "scene_composition": "nsfw, 1boy, 1girl, hetero, spooning, sex from behind, vaginal, lying, on side, penis",
+        "framing": "from front, whole body, cinematic angle",
+        "background": "on bed, bedroom, indoors, dim lighting",
+        "characters": {
+            "girl": {
+                "centers": "C3",
+                "action_tags": "target#sex, lying, on side, leg up, leg lift, looking back",
+                "expression_base": "blush, open mouth, half-closed eyes, tears, steaming body, intimate",
+                "uc": "male, 1boy, facing viewer"
+            },
+            "boy": {
+                "centers": "B3",
+                "action_tags": "source#sex, lying, on side, spooning, behind girl, mutual#hug, arm around waist, cuddling",
+                "expression_base": "",
+                "uc": "female, 1girl, breasts, long hair"
+            }
+        },
+        "uc_extra": "simple background, white background, fused bodies"
+    }
+}

@@ -1,0 +1,333 @@
+{
+    "_comment": "Characters Library v2.1 - Aligned with User Plan",
+    "kokoa": {
+        "name": "Kokoa",
+        "personality": "mesugaki",
+        "traits": [
+            "petite",
+            "bratty",
+            "sadist",
+            "defiant"
+        ],
+        "appearance": {
+            "hair": [
+                "silver hair",
+                "short hair",
+                "bob cut"
+            ],
+            "eyes": [
+                "red eyes",
+                "smug"
+            ],
+            "skin": [
+                "pale skin"
+            ],
+            "body": [
+                "flat chest",
+                "slender"
+            ],
+            "features": [
+                "cheeky grin",
+                "fang"
+            ]
+        },
+        "outfit_default": "school_uniform",
+        "uc": "nsfw"
+    },
+    "asuka": {
+        "name": "Asuka",
+        "personality": "tsundere",
+        "traits": [
+            "athletic",
+            "prideful",
+            "defiant"
+        ],
+        "appearance": {
+            "hair": [
+                "red hair",
+                "twintails",
+                "long hair"
+            ],
+            "eyes": [
+                "blue eyes",
+                "tsurime"
+            ],
+            "skin": [
+                "fair skin"
+            ],
+            "body": [
+                "petite",
+                "slender"
+            ],
+            "features": [
+                "ribbon"
+            ]
+        },
+        "outfit_default": "school_uniform",
+        "uc": "nsfw"
+    },
+    "yuno": {
+        "name": "Yuno",
+        "personality": "yandere",
+        "traits": [
+            "obsessive",
+            "sensitive"
+        ],
+        "appearance": {
+            "hair": [
+                "pink hair",
+                "long hair",
+                "styled hair"
+            ],
+            "eyes": [
+                "pink eyes",
+                "empty eyes",
+                "yandere eyes"
+            ],
+            "skin": [
+                "pale skin"
+            ],
+            "body": [
+                "medium breasts"
+            ],
+            "features": [
+                "trance"
+            ]
+        },
+        "outfit_default": "school_uniform",
+        "uc": "happy"
+    },
+    "tomoko": {
+        "name": "Tomoko",
+        "personality": "dandere",
+        "traits": [
+            "introvert",
+            "pessimist",
+            "messy"
+        ],
+        "appearance": {
+            "hair": [
+                "black hair",
+                "messy hair",
+                "shaggy hair"
+            ],
+            "eyes": [
+                "black eyes",
+                "bags under eyes"
+            ],
+            "skin": [
+                "pale skin"
+            ],
+            "body": [
+                "slender",
+                "bad posture"
+            ],
+            "features": [
+                "dark circles"
+            ]
+        },
+        "outfit_default": "school_uniform",
+        "uc": "smile, happy, bright"
+    },
+    "kurumi": {
+        "name": "Kurumi",
+        "personality": "pure",
+        "traits": [
+            "sadist",
+            "manipulative",
+            "smart"
+        ],
+        "appearance": {
+            "hair": [
+                "honey blonde hair",
+                "long hair",
+                "wavy hair"
+            ],
+            "eyes": [
+                "brown eyes",
+                "gentle eyes"
+            ],
+            "skin": [
+                "fair skin"
+            ],
+            "body": [
+                "medium breasts"
+            ],
+            "features": [
+                "gentle smile"
+            ]
+        },
+        "outfit_default": "school_uniform",
+        "uc": "angry"
+    },
+    "marin": {
+        "name": "Marin",
+        "personality": "gal",
+        "traits": [
+            "busty",
+            "slutty",
+            "oral_expert",
+            "sadist"
+        ],
+        "appearance": {
+            "hair": [
+                "blonde hair",
+                "pink streaks",
+                "long hair"
+            ],
+            "eyes": [
+                "pink eyes",
+                "red eyes"
+            ],
+            "skin": [
+                "tanned skin",
+                "tanlines"
+            ],
+            "body": [
+                "huge breasts",
+                "thick thighs",
+                "curvy"
+            ],
+            "features": [
+                "piercings",
+                "navel piercing",
+                "fingernails"
+            ]
+        },
+        "outfit_default": "casual",
+        "uc": "pale skin"
+    },
+    "kasumi": {
+        "name": "Kasumi",
+        "personality": "genki",
+        "traits": [
+            "athletic",
+            "virgin",
+            "energetic"
+        ],
+        "appearance": {
+            "hair": [
+                "brown hair",
+                "short hair",
+                "spiky hair"
+            ],
+            "eyes": [
+                "amber eyes"
+            ],
+            "skin": [
+                "sunburn",
+                "slightly tanned"
+            ],
+            "body": [
+                "fit",
+                "abs",
+                "small breasts"
+            ],
+            "features": [
+                "smile",
+                "sweat"
+            ]
+        },
+        "outfit_default": "track_suit",
+        "uc": "depressed"
+    },
+    "shizuku": {
+        "name": "Shizuku",
+        "personality": "pure",
+        "traits": [
+            "motherly",
+            "virgin",
+            "submissive"
+        ],
+        "appearance": {
+            "hair": [
+                "black hair",
+                "hime cut",
+                "straight hair",
+                "long hair"
+            ],
+            "eyes": [
+                "purple eyes"
+            ],
+            "skin": [
+                "pale skin"
+            ],
+            "body": [
+                "large breasts",
+                "yamato nadeshiko"
+            ],
+            "features": [
+                "expressionless"
+            ]
+        },
+        "outfit_default": "miko_outfit",
+        "uc": "short hair"
+    },
+    "elise": {
+        "name": "Elise",
+        "personality": "ojou",
+        "traits": [
+            "prideful",
+            "busty",
+            "masochist"
+        ],
+        "appearance": {
+            "hair": [
+                "blonde hair",
+                "drill hair",
+                "twintails"
+            ],
+            "eyes": [
+                "green eyes",
+                "sharp eyes"
+            ],
+            "skin": [
+                "fair skin"
+            ],
+            "body": [
+                "large breasts",
+                "elegant"
+            ],
+            "features": [
+                "fan",
+                "jewelry"
+            ]
+        },
+        "outfit_default": "elegant_dress",
+        "uc": "dirty"
+    },
+    "kyoko": {
+        "name": "Kyoko",
+        "personality": "lazy",
+        "traits": [
+            "busty",
+            "endurance",
+            "mature"
+        ],
+        "appearance": {
+            "hair": [
+                "brown hair",
+                "ponytail",
+                "wavy hair"
+            ],
+            "eyes": [
+                "brown eyes",
+                "tired eyes"
+            ],
+            "skin": [
+                "fair skin"
+            ],
+            "body": [
+                "huge breasts",
+                "plump",
+                "mature female"
+            ],
+            "features": [
+                "glasses",
+                "mole under eye"
+            ]
+        },
+        "outfit_default": "office_lady",
+        "uc": "energetic"
+    }
+}

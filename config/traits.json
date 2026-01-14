@@ -1,0 +1,297 @@
+{
+    "_comment": "特性系统 v4.3 - 与 expressions.json v4.3 同步 (20+ 种特性)",
+    "traits": {
+        "_category_physical": "=== 身体特性 ===",
+        "busty": {
+            "name": "巨乳 (Busty)",
+            "description": "丰满的胸部，容姿+",
+            "stat_modifier": {
+                "looks": 10
+            },
+            "override": {}
+        },
+        "petite": {
+            "name": "贫乳/萝莉 (Petite)",
+            "description": "小巧可爱的身材",
+            "stat_modifier": {
+                "looks": 5
+            },
+            "override": {
+                "shy": "shy_blush"
+            }
+        },
+        "athletic": {
+            "name": "运动体型 (Athletic)",
+            "description": "健康有活力的身材",
+            "stat_modifier": {
+                "technique": 10
+            },
+            "override": {}
+        },
+        "_category_personality": "=== 性格特性 ===",
+        "virgin": {
+            "name": "处女 (Virgin)",
+            "description": "初次服务加成大，精神损耗大",
+            "stat_modifier": {
+                "mental": -20
+            },
+            "override": {
+                "aroused": "aroused_shy",
+                "climax": "climax_resist"
+            }
+        },
+        "slutty": {
+            "name": "好色 (Slutty)",
+            "description": "H表情增强，精神损耗小",
+            "stat_modifier": {
+                "mental": 10
+            },
+            "override": {
+                "default": "aroused_light",
+                "aroused": "aroused_heavy",
+                "climax": "ahegao_smile"
+            }
+        },
+        "prideful": {
+            "name": "高傲 (Prideful)",
+            "description": "初期反抗强，堕落后反差大",
+            "stat_modifier": {},
+            "override": {
+                "angry": "ojou_disgust",
+                "disgust": "disgust_sneer"
+            }
+        },
+        "submissive": {
+            "name": "顺从 (Submissive)",
+            "description": "精神损耗小，收费降低",
+            "stat_modifier": {
+                "mental": 15
+            },
+            "override": {
+                "default": "submit_obedient",
+                "aroused": "submit_accepting"
+            }
+        },
+        "defiant": {
+            "name": "反抗 (Defiant)",
+            "description": "精神损耗大，客户满意度随机",
+            "stat_modifier": {
+                "mental": -10
+            },
+            "override": {
+                "default": "resist_glare",
+                "angry": "angry_rage"
+            }
+        },
+        "_category_service": "=== 服务特性 ===",
+        "masochist": {
+            "name": "M属性 (Masochist)",
+            "description": "享受被虐待，特殊服务解锁",
+            "stat_modifier": {
+                "mental": 10
+            },
+            "override": {
+                "fear": "aroused_light",
+                "climax": "ahegao_crying"
+            }
+        },
+        "sadist": {
+            "name": "S属性 (Sadist)",
+            "description": "喜欢支配，冷笑表情",
+            "stat_modifier": {},
+            "override": {
+                "happy": "smug_cold",
+                "angry": "disgust_sneer",
+                "aroused": "smug_cold"
+            }
+        },
+        "oral_expert": {
+            "name": "口技达人 (Oral Expert)",
+            "description": "口服务收费+",
+            "stat_modifier": {
+                "technique": 15
+            },
+            "override": {
+                "aroused": "aroused_light"
+            }
+        },
+        "sensitive": {
+            "name": "敏感体质 (Sensitive)",
+            "description": "ahegao更容易触发",
+            "stat_modifier": {},
+            "override": {
+                "aroused": "aroused_heavy",
+                "climax": "ahegao_basic"
+            }
+        },
+        "endurance": {
+            "name": "耐久 (Endurance)",
+            "description": "可连续服务次数+",
+            "stat_modifier": {
+                "mental": 20
+            },
+            "override": {}
+        },
+        "_category_special": "=== 特殊特性 ===",
+        "innocent": {
+            "name": "天然呆 (Innocent)",
+            "description": "不懂H事，困惑表情",
+            "stat_modifier": {},
+            "override": {
+                "aroused": "reluctant_confused",
+                "climax": "climax_reluctant"
+            }
+        },
+        "bratty": {
+            "name": "小恶魔 (Bratty)",
+            "description": "喜欢捉弄人",
+            "stat_modifier": {},
+            "override": {
+                "happy": "mesugaki_smirk",
+                "angry": "mesugaki_mock"
+            }
+        },
+        "motherly": {
+            "name": "母性 (Motherly)",
+            "description": "温柔包容，照顾型",
+            "stat_modifier": {},
+            "override": {
+                "default": "happy_gentle",
+                "love": "love_gentle"
+            }
+        },
+        "clumsy": {
+            "name": "冒失 (Clumsy)",
+            "description": "容易摔倒，迷糊",
+            "stat_modifier": {
+                "technique": -10
+            },
+            "override": {
+                "default": "reluctant_confused",
+                "aroused": "shy_hiding",
+                "climax": "surprised_shock"
+            }
+        },
+        "bookworm": {
+            "name": "文学少女 (Bookworm)",
+            "description": "喜欢读书，知性气息，眼镜娘",
+            "stat_modifier": {
+                "mental": 10
+            },
+            "override": {
+                "default": "neutral_reading",
+                "shy": "shy_hiding"
+            }
+        },
+        "_category_status": "=== 状态特性 (游戏中获得) ===",
+        "broken": {
+            "name": "崩壊 (Broken)",
+            "description": "精神归零触发，表情固定为崩坏",
+            "stat_modifier": {},
+            "override": {
+                "default": "broken_empty",
+                "happy": "broken_smile",
+                "sad": "broken_crying",
+                "aroused": "broken_smile",
+                "climax": "ahegao_crying"
+            }
+        },
+        "addicted": {
+            "name": "中毒 (Addicted)",
+            "description": "堕落度>80触发，主动要求服务",
+            "stat_modifier": {},
+            "override": {
+                "default": "addicted_eager",
+                "happy": "addicted_ecstasy",
+                "aroused": "addicted_craving",
+                "climax": "climax_addicted"
+            }
+        },
+        "pregnant": {
+            "name": "怀孕 (Pregnant)",
+            "description": "特定事件触发，特殊表情",
+            "stat_modifier": {},
+            "override": {
+                "default": "shy_heavy",
+                "happy": "love_gentle"
+            }
+        },
+        "trained": {
+            "name": "调教完成 (Trained)",
+            "description": "完成调教线触发，特殊服务解锁",
+            "stat_modifier": {},
+            "override": {
+                "default": "submit_obedient",
+                "happy": "addicted_eager"
+            }
+        },
+        "obsessive": {
+            "name": "痴迷 (Obsessive)",
+            "description": "对某人异常执着",
+            "stat_modifier": {
+                "mental": -5
+            },
+            "override": {
+                "love": "love_obsessed"
+            }
+        },
+        "introvert": {
+            "name": "内向 (Introvert)",
+            "description": "不善交际，喜欢独处",
+            "stat_modifier": {},
+            "override": {
+                "shy": "shy_hiding"
+            }
+        },
+        "pessimist": {
+            "name": "悲观 (Pessimist)",
+            "description": "总是往坏处想",
+            "stat_modifier": {
+                "mental": -10
+            },
+            "override": {
+                "happy": "reluctant_confused"
+            }
+        },
+        "messy": {
+            "name": "邋遢 (Messy)",
+            "description": "不修边幅",
+            "stat_modifier": {},
+            "override": {}
+        },
+        "manipulative": {
+            "name": "腹黑 (Manipulative)",
+            "description": "表面温柔内心黑暗",
+            "stat_modifier": {
+                "technique": 10
+            },
+            "override": {
+                "happy": "smug_cold"
+            }
+        },
+        "smart": {
+            "name": "聪明 (Smart)",
+            "description": "智力高，学习快",
+            "stat_modifier": {
+                "technique": 5
+            },
+            "override": {}
+        },
+        "energetic": {
+            "name": "活力 (Energetic)",
+            "description": "精力充沛",
+            "stat_modifier": {
+                "stamina": 10
+            },
+            "override": {
+                "default": "happy_bright"
+            }
+        },
+        "mature": {
+            "name": "成熟 (Mature)",
+            "description": "成熟稳重的大人",
+            "stat_modifier": {},
+            "override": {}
+        }
+    }
+}

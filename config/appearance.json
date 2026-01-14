@@ -1,0 +1,267 @@
+{
+    "archetype_weights": {
+        "age": {
+            "teenage": 30,
+            "young": 40,
+            "mature female": 10,
+            "loli": 10,
+            "milf": 10,
+            "child": 5
+        },
+        "height": {
+            "petite": 30,
+            "medium height": 50,
+            "tall": 20
+        },
+        "cup": {
+            "flat chest": 15,
+            "small breasts": 20,
+            "medium breasts": 30,
+            "large breasts": 20,
+            "huge breasts": 10,
+            "gigantic breasts": 5
+        }
+    },
+    "hair": {
+        "color": [
+            "blonde hair",
+            "brown hair",
+            "black hair",
+            "blue hair",
+            "pink hair",
+            "purple hair",
+            "white hair",
+            "silver hair",
+            "red hair",
+            "green hair",
+            "orange hair",
+            "grey hair",
+            "platinum blonde hair",
+            "golden hair",
+            "light blue hair",
+            "dark blue hair"
+        ],
+        "length": [
+            "short hair",
+            "medium hair",
+            "long hair",
+            "very long hair",
+            "absurdly long hair"
+        ],
+        "style_base": [
+            "ponytail",
+            "twintails",
+            "braid",
+            "bob cut",
+            "hime cut",
+            "messy hair",
+            "straight hair",
+            "wavy hair",
+            "curly hair",
+            "bun",
+            "updo"
+        ],
+        "dna_mandatory": {
+            "_comment": "每组必选其一",
+            "bangs": [
+                "blunt bangs",
+                "swept bangs",
+                "parted bangs",
+                "hair over one eye",
+                "hair between eyes",
+                "sideswept bangs"
+            ],
+            "side": [
+                "sidelocks",
+                "hair behind ear",
+                "hair over shoulder",
+                "braided ponytail",
+                "side ponytail",
+                "drill hair"
+            ],
+            "posterior": [
+                "ahoge",
+                "antenna hair",
+                "two-side up",
+                "low twintails",
+                "twin braids",
+                "single braid"
+            ]
+        },
+        "dna_optional": [
+            "hair ribbon",
+            "hair ornament",
+            "hair flower",
+            "hair bell",
+            "hair stick",
+            "hair bobbles",
+            "scrunchie",
+            "white ribbon",
+            "red ribbon",
+            "blue ribbon",
+            "black ribbon"
+        ]
+    },
+    "eyes": {
+        "color": [
+            "blue eyes",
+            "red eyes",
+            "green eyes",
+            "purple eyes",
+            "yellow eyes",
+            "pink eyes",
+            "brown eyes",
+            "black eyes",
+            "grey eyes",
+            "orange eyes",
+            "aqua eyes",
+            "heterochromia"
+        ],
+        "shape": [
+            "tsurime",
+            "tareme",
+            "jitome",
+            "slit pupils",
+            "heart-shaped pupils",
+            "empty eyes",
+            "sanpaku",
+            "soft eyes",
+            "sharp eyes",
+            "crazy eyes"
+        ]
+    },
+    "body": {
+        "_comment": "身体特征 - 每个类别互斥，只选一个",
+        "age": [
+            "teenage",
+            "young",
+            "mature female",
+            "loli",
+            "milf",
+            "child"
+        ],
+        "height": [
+            "petite",
+            "medium height",
+            "tall"
+        ],
+        "cup": [
+            "flat chest",
+            "small breasts",
+            "medium breasts",
+            "large breasts",
+            "huge breasts",
+            "gigantic breasts"
+        ],
+        "figure": [
+            "slim",
+            "plump",
+            "curvy",
+            "muscle",
+            "athletic",
+            "thick thighs",
+            "wide hips"
+        ],
+        "pubic_hair": [
+            "no pubic hair",
+            "white pubic hair",
+            "pubic hair",
+            "bushy pubic hair",
+            "landing strip"
+        ],
+        "skin": [
+            "pale skin",
+            "fair skin",
+            "tanned skin",
+            "dark skin"
+        ]
+    },
+    "face": {
+        "features": [
+            "round face",
+            "sharp face",
+            "soft face"
+        ],
+        "details": [
+            "blush",
+            "freckles",
+            "scar",
+            "bandage",
+            "facial mark",
+            "beauty mark",
+            "mole under eye",
+            "mole under mouth",
+            "makeup",
+            "eyeshadow",
+            "lipstick",
+            "blush stickers"
+        ]
+    },
+    "attributes": {
+        "accessories": [
+            "glasses",
+            "sunglasses",
+            "eyepatch",
+            "mask",
+            "earrings",
+            "necklace",
+            "choker",
+            "collar",
+            "ribbon",
+            "scarf",
+            "gloves",
+            "wrist cuffs",
+            "fan",
+            "hair ornament",
+            "mini top hat",
+            "nurse cap",
+            "maid headdress",
+            "wolf ears",
+            "cow ears",
+            "mouse ears",
+            "rabbit ears",
+            "cat ears",
+            "fox ears",
+            "dog ears",
+            "nail polish"
+        ],
+        "status": [
+            "sweat",
+            "tears",
+            "drool",
+            "blood",
+            "gloom"
+        ]
+    },
+    "logic_rules": {
+        "_comment": "逻辑冲突规则 (如果出现Key，则移除Value)",
+        "short hair": [
+            "twintails",
+            "ponytail",
+            "braid",
+            "two-side up",
+            "drill hair",
+            "bun"
+        ],
+        "very long hair": [
+            "pixie cut",
+            "bob cut"
+        ],
+        "bald": [
+            "hair",
+            "twintails",
+            "ponytail",
+            "braid",
+            "ahoge"
+        ],
+        "glasses": [
+            "eyepatch",
+            "sunglasses",
+            "mask"
+        ],
+        "bun": [
+            "short hair",
+            "bob cut"
+        ]
+    }
+}

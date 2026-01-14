@@ -1,0 +1,55 @@
+{
+  "templates": {
+    "default": {
+      "prompt": "1girl, solo, upper body, facing viewer",
+      "uc": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry"
+    },
+    "boy_template": {
+      "prompt": "1boy, male focus, faceless male, short hair, muscular body",
+      "uc": "female, 1girl, breasts, long hair, skirt"
+    }
+  },
+  "bias": {
+    "hair": {
+      "gal": {"color": ["blonde hair", "pink hair", "brown hair", "streaked hair"], "probability": 0.6},
+      "pure": {"color": ["black hair", "silver hair", "dark blue hair"], "probability": 0.5},
+      "mesugaki": {"dna_mandatory": ["posterior", "bangs"], "probability": 0.6},
+      "ojou": {"dna_mandatory": ["side"], "probability": 0.6},
+      "kuudere": {"color": ["silver hair", "white hair", "blue hair"], "probability": 0.5},
+      "dandere": {"color": ["purple hair", "brown hair", "black hair"], "probability": 0.4},
+      "lazy": {"style_base": ["messy hair"], "dna_mandatory": ["posterior"], "probability": 0.7}
+    },
+    "body": {
+      "mesugaki": {"age": ["loli", "child"], "cup": ["flat chest", "small breasts"], "figure": ["slender"], "probability": 0.6},
+      "milf": {"age": ["milf", "mature female"], "cup": ["large breasts", "huge breasts"], "figure": ["curvy", "plump"], "probability": 0.7},
+      "gal": {"skin": ["tanned skin", "dark skin"], "figure": ["curvy"], "probability": 0.6},
+      "genki": {"skin": ["tanned skin"], "figure": ["athletic"], "probability": 0.5},
+      "ojou": {"cup": ["medium breasts", "large breasts"], "probability": 0.4},
+      "pure": {"skin": ["pale skin"], "probability": 0.5},
+      "kuudere": {"figure": ["slender"], "probability": 0.5}
+    },
+    "pubic_hair": {
+      "gal": ["no pubic hair", "landing strip"],
+      "milf": ["pubic hair", "bushy pubic hair"],
+      "mature female": ["pubic hair"],
+      "pure": ["no pubic hair"]
+    },
+    "eyes": {
+      "tsundere": {"shape": ["tsurime"], "probability": 0.7},
+      "mesugaki": {"shape": ["tsurime", "heart-shaped pupils"], "probability": 0.6},
+      "pure": {"shape": ["tareme"], "probability": 0.6},
+      "motherly": {"shape": ["tareme", "soft eyes"], "probability": 0.6},
+      "kuudere": {"shape": ["jitome", "empty eyes"], "probability": 0.6},
+      "dandere": {"shape": ["jitome", "covered eyes"], "probability": 0.5},
+      "yandere": {"shape": ["empty eyes", "crazy eyes"], "probability": 0.7},
+      "gal": {"shape": ["slit pupils", "heart-shaped pupils"], "probability": 0.5}
+    },
+    "attributes": {
+      "mesugaki": {"face": ["blush stickers", "facial mark"], "accessories": ["hair bell", "scrunchie"]},
+      "ojou": {"face": ["beauty mark"], "accessories": ["fan", "hair ornament"]},
+      "yandere": {"face": ["shadowed face", "empty eyes"], "status": ["blood"]},
+      "gal": {"face": ["makeup", "eyeshadow", "lipstick"], "accessories": ["earrings", "necklace", "nail polish", "choker"]},
+      "lazy": {"face": ["eye bags", "sleepy"]}
+    }
+  }
+}

@@ -1,0 +1,5 @@
+output_*
+__pycache__/
+*.pyc
+.env
+nai_token.txt

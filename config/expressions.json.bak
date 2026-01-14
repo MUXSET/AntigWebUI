@@ -1,0 +1,462 @@
+{
+    "_comment": "表情库 v4.3 - 精简版 (去除 Mood 已有的 tag)",
+    "_rules": [
+        "1. neutral mood: 需要 {{{}}} 强调 (保持不变)",
+        "2. 其他 mood: 去除 Mood 本身包含的 tag (如 shy 不加 blush, surprised 不加 wide eyes)",
+        "3. 强调语法仅用于特殊的非 Mood 特征"
+    ],
+    "_valid_moods": [
+        "neutral",
+        "happy",
+        "sad",
+        "angry",
+        "scared",
+        "surprised",
+        "tired",
+        "excited",
+        "nervous",
+        "thinking",
+        "confused",
+        "shy",
+        "disgusted",
+        "smug",
+        "bored",
+        "laughing",
+        "irritated",
+        "aroused",
+        "embarrassed",
+        "worried",
+        "love",
+        "determined",
+        "hurt",
+        "playful"
+    ],
+    "expressions": {
+        "_category_neutral": "=== 中性/冷淡系 (保持高权重) ===",
+        "neutral_calm": {
+            "mood": "neutral",
+            "prompt": "",
+            "defry": 3
+        },
+        "neutral_cold": {
+            "mood": "neutral",
+            "prompt": "{{{cold eyes}}}, {stern}",
+            "defry": 3
+        },
+        "neutral_empty": {
+            "mood": "neutral",
+            "prompt": "{{{{{empty eyes}}}}}, {{{hollow}}}, lifeless",
+            "defry": 2
+        },
+        "neutral_sleepy": {
+            "mood": "tired",
+            "prompt": "half-closed eyes, drowsy",
+            "defry": 2
+        },
+        "neutral_drool": {
+            "mood": "neutral",
+            "prompt": "{{{{{drooling}}}}}, {{{empty eyes}}}",
+            "defry": 2
+        },
+        "_category_happy": "=== 开心系 ===",
+        "happy_gentle": {
+            "mood": "happy",
+            "prompt": "soft eyes",
+            "defry": 2
+        },
+        "happy_bright": {
+            "mood": "happy",
+            "prompt": "sparkling eyes, open mouth",
+            "defry": 0
+        },
+        "happy_closed": {
+            "mood": "happy",
+            "prompt": "closed eyes",
+            "defry": 1
+        },
+        "happy_laugh": {
+            "mood": "laughing",
+            "prompt": "open mouth, tears of joy",
+            "defry": 0
+        },
+        "happy_smirk": {
+            "mood": "smug",
+            "prompt": "half-smile",
+            "defry": 1
+        },
+        "_category_sad": "=== 悲伤系 ===",
+        "sad_light": {
+            "mood": "sad",
+            "prompt": "downcast eyes",
+            "defry": 2
+        },
+        "sad_crying": {
+            "mood": "sad",
+            "prompt": "crying",
+            "defry": 0
+        },
+        "sad_tearing": {
+            "mood": "sad",
+            "prompt": "teary eyes, watery eyes",
+            "defry": 1
+        },
+        "sad_sobbing": {
+            "mood": "sad",
+            "prompt": "{{sobbing}}, tears streaming",
+            "defry": 0
+        },
+        "_category_angry": "=== 愤怒系 ===",
+        "angry_frown": {
+            "mood": "angry",
+            "prompt": "furrowed brow",
+            "defry": 1
+        },
+        "angry_rage": {
+            "mood": "angry",
+            "prompt": "gritted teeth, veins, glaring",
+            "defry": 0
+        },
+        "angry_glare": {
+            "mood": "angry",
+            "prompt": "sharp glare, cold eyes",
+            "defry": 0
+        },
+        "_category_scared": "=== 恐惧系 ===",
+        "scared_fear": {
+            "mood": "scared",
+            "prompt": "trembling",
+            "defry": 0
+        },
+        "scared_terrified": {
+            "mood": "scared",
+            "prompt": "shaking",
+            "defry": 0
+        },
+        "scared_panic": {
+            "mood": "scared",
+            "prompt": "dilated pupils, sweating",
+            "defry": 0
+        },
+        "_category_surprised": "=== 惊讶系 ===",
+        "surprised_shock": {
+            "mood": "surprised",
+            "prompt": "open mouth",
+            "defry": 0
+        },
+        "surprised_mild": {
+            "mood": "surprised",
+            "prompt": "raised eyebrows",
+            "defry": 2
+        },
+        "_category_shy": "=== 害羞系 ===",
+        "shy_blush": {
+            "mood": "shy",
+            "prompt": "averted eyes",
+            "defry": 1
+        },
+        "shy_heavy": {
+            "mood": "embarrassed",
+            "prompt": "flustered",
+            "defry": 0
+        },
+        "shy_tsundere": {
+            "mood": "irritated",
+            "prompt": "pouting",
+            "defry": 0
+        },
+        "_category_smug": "=== 得意/傲慢系 ===",
+        "smug_confident": {
+            "mood": "smug",
+            "prompt": "half-lidded eyes",
+            "defry": 1
+        },
+        "smug_cold": {
+            "mood": "smug",
+            "prompt": "condescending",
+            "defry": 0
+        },
+        "smug_mischievous": {
+            "mood": "smug",
+            "prompt": "playful eyes",
+            "defry": 0
+        },
+        "_category_disgust": "=== 厌恶/蔑视系 ===",
+        "disgust_sneer": {
+            "mood": "disgusted",
+            "prompt": "narrowed eyes",
+            "defry": 0
+        },
+        "disgust_contempt": {
+            "mood": "disgusted",
+            "prompt": "contemptuous eyes, frown",
+            "defry": 0
+        },
+        "_category_yandere": "=== 病娇系 ===",
+        "yandere_stare": {
+            "mood": "determined",
+            "prompt": "{{{empty eyes}}}, slight smile",
+            "defry": 0
+        },
+        "yandere_love": {
+            "mood": "love",
+            "prompt": "heart pupils, obsessed",
+            "defry": 0
+        },
+        "yandere_shadow": {
+            "mood": "determined",
+            "prompt": "shadowed face, glowing eyes",
+            "defry": 0
+        },
+        "yandere_crazy": {
+            "mood": "laughing",
+            "prompt": "crazy smile",
+            "defry": 0
+        },
+        "_category_aroused": "=== 色气系 ===",
+        "aroused_light": {
+            "mood": "aroused",
+            "prompt": "flushed, half-lidded eyes",
+            "defry": 2
+        },
+        "aroused_heavy": {
+            "mood": "aroused",
+            "prompt": "heart pupils, drooling",
+            "defry": 0
+        },
+        "aroused_shy": {
+            "mood": "embarrassed",
+            "prompt": "teary",
+            "defry": 1
+        },
+        "_category_ahegao": "=== 阿黑颜系 ===",
+        "ahegao_basic": {
+            "mood": "aroused",
+            "prompt": "{{rolling eyes}}, {tongue out}, {drooling}",
+            "defry": 0
+        },
+        "ahegao_light": {
+            "mood": "aroused",
+            "prompt": "{half-rolled eyes}, slight drool",
+            "defry": 1
+        },
+        "ahegao_crying": {
+            "mood": "sad",
+            "prompt": "{{rolling eyes}}, drooling",
+            "defry": 0
+        },
+        "ahegao_smile": {
+            "mood": "happy",
+            "prompt": "{{rolling eyes}}, {drooling}, open smile",
+            "defry": 0
+        },
+        "_category_broken": "=== 崩坏系 ===",
+        "broken_empty": {
+            "mood": "neutral",
+            "prompt": "{{{{{empty eyes}}}}}, {{{hollow}}}, lifeless",
+            "defry": 3
+        },
+        "broken_crying": {
+            "mood": "scared",
+            "prompt": "trembling, {wide eyes}",
+            "defry": 0
+        },
+        "broken_laugh": {
+            "mood": "laughing",
+            "prompt": "{{{empty eyes}}}, wide smile, tears",
+            "defry": 0
+        },
+        "broken_smile": {
+            "mood": "happy",
+            "prompt": "{{{empty eyes}}}, hollow smile, {drool}",
+            "defry": 0
+        },
+        "broken_drool": {
+            "mood": "neutral",
+            "prompt": "{{{{{drooling}}}}}, {{{{{empty eyes}}}}}, {{{tongue out}}}",
+            "defry": 2
+        },
+        "_category_love": "=== 恋爱系 ===",
+        "love_gentle": {
+            "mood": "love",
+            "prompt": "soft eyes, gentle smile",
+            "defry": 1
+        },
+        "love_shy": {
+            "mood": "shy",
+            "prompt": "sparkling eyes",
+            "defry": 1
+        },
+        "love_obsessed": {
+            "mood": "love",
+            "prompt": "heart pupils, intense stare",
+            "defry": 0
+        },
+        "_category_corruption": "=== 堕落阶段 ===",
+        "resist_glare": {
+            "mood": "angry",
+            "prompt": "defiant eyes, gritted teeth",
+            "defry": 0
+        },
+        "resist_tears": {
+            "mood": "sad",
+            "prompt": "glaring",
+            "defry": 0
+        },
+        "resist_pleading": {
+            "mood": "scared",
+            "prompt": "teary eyes, trembling",
+            "defry": 0
+        },
+        "reluctant_endure": {
+            "mood": "nervous",
+            "prompt": "averted eyes, slight blush",
+            "defry": 1
+        },
+        "reluctant_confused": {
+            "mood": "confused",
+            "prompt": "confused eyes, blush",
+            "defry": 1
+        },
+        "reluctant_pleasure": {
+            "mood": "aroused",
+            "prompt": "teary, conflicted",
+            "defry": 0
+        },
+        "submit_obedient": {
+            "mood": "neutral",
+            "prompt": "{{{empty eyes}}}, {slight blush}",
+            "defry": 2
+        },
+        "submit_accepting": {
+            "mood": "aroused",
+            "prompt": "half-lidded eyes, flushed",
+            "defry": 1
+        },
+        "submit_waiting": {
+            "mood": "shy",
+            "prompt": "expectant eyes",
+            "defry": 1
+        },
+        "addicted_eager": {
+            "mood": "excited",
+            "prompt": "sparkling eyes, flushed",
+            "defry": 0
+        },
+        "addicted_craving": {
+            "mood": "aroused",
+            "prompt": "heart pupils, drooling",
+            "defry": 0
+        },
+        "addicted_ecstasy": {
+            "mood": "happy",
+            "prompt": "{{rolling eyes}}, drooling",
+            "defry": 0
+        },
+        "_category_climax": "=== 高潮变体 ===",
+        "climax_resist": {
+            "mood": "scared",
+            "prompt": "tears, wide eyes, trembling",
+            "defry": 0
+        },
+        "climax_reluctant": {
+            "mood": "embarrassed",
+            "prompt": "tears",
+            "defry": 0
+        },
+        "climax_submit": {
+            "mood": "aroused",
+            "prompt": "{{rolling eyes}}, flushed",
+            "defry": 0
+        },
+        "climax_addicted": {
+            "mood": "happy",
+            "prompt": "{{rolling eyes}}, {drooling}, ecstatic",
+            "defry": 0
+        },
+        "_category_ojou": "=== 大小姐特殊 ===",
+        "ojou_haughty": {
+            "mood": "smug",
+            "prompt": "half-lidded eyes, condescending",
+            "defry": 0
+        },
+        "ojou_disgust": {
+            "mood": "disgusted",
+            "prompt": "narrowed eyes, frown",
+            "defry": 0
+        },
+        "ojou_fallen": {
+            "mood": "aroused",
+            "prompt": "{{rolling eyes}}, drooling, tears",
+            "defry": 0
+        },
+        "ojou_begging": {
+            "mood": "love",
+            "prompt": "teary eyes, desperate",
+            "defry": 0
+        },
+        "_category_mesugaki": "=== 雌小鬼特殊 ===",
+        "mesugaki_smirk": {
+            "mood": "smug",
+            "prompt": "mischievous eyes",
+            "defry": 0
+        },
+        "mesugaki_mock": {
+            "mood": "laughing",
+            "prompt": "mocking eyes, open mouth",
+            "defry": 0
+        },
+        "mesugaki_defeated": {
+            "mood": "scared",
+            "prompt": "tears, wide eyes",
+            "defry": 0
+        },
+        "mesugaki_broken": {
+            "mood": "aroused",
+            "prompt": "{{rolling eyes}}, tears, drooling",
+            "defry": 0
+        },
+        "_category_dandere": "=== 弱气特殊 ===",
+        "dandere_timid": {
+            "mood": "nervous",
+            "prompt": "downcast eyes",
+            "defry": 1
+        },
+        "dandere_scared": {
+            "mood": "scared",
+            "prompt": "teary eyes, trembling",
+            "defry": 0
+        },
+        "_category_lazy": "=== 懒惰系特殊 ===",
+        "bored_sleepy": {
+            "mood": "tired",
+            "prompt": "half-closed eyes, yawning",
+            "defry": 2
+        },
+        "annoyed_irritated": {
+            "mood": "irritated",
+            "prompt": "slight frown, half-lidded eyes",
+            "defry": 1
+        },
+        "submit_lying_down": {
+            "mood": "tired",
+            "prompt": "relaxed, half-closed eyes, accepting",
+            "defry": 2
+        },
+        "addicted_sleepy": {
+            "mood": "aroused",
+            "prompt": "drowsy, flushed, half-closed eyes",
+            "defry": 1
+        },
+        "_category_bookworm": "=== 文学少女特殊 ===",
+        "neutral_reading": {
+            "mood": "neutral",
+            "prompt": "focused eyes, slight concentration",
+            "defry": 2
+        },
+        "shy_hiding": {
+            "mood": "shy",
+            "prompt": "hiding behind book, peeking, averted eyes",
+            "defry": 1
+        }
+    }
+}
